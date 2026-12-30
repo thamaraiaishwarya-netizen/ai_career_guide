@@ -1,0 +1,140 @@
+{
+  "trained_at": "2026-12-29T10:37:25.170636+00:00",
+  "dataset_rows": 1750,
+  "num_careers": 14,
+  "career_classes": [
+    "AI Engineer",
+    "Backend Developer",
+    "Business Analyst",
+    "Cloud Engineer",
+    "Cybersecurity Analyst",
+    "Data Analyst",
+    "Data Scientist",
+    "DevOps Engineer",
+    "Full Stack Developer",
+    "Machine Learning Engineer",
+    "Python Developer",
+    "Software Tester",
+    "UI/UX Designer",
+    "Web Developer"
+  ],
+  "feature_count": 34,
+  "features": [
+    "academic_percentage",
+    "education_level",
+    "technical_interest_score",
+    "programming_score",
+    "logical_reasoning_score",
+    "problem_solving_score",
+    "communication_score",
+    "domain_software_dev",
+    "domain_data_science",
+    "domain_ai",
+    "domain_ml",
+    "domain_web_dev",
+    "domain_cybersecurity",
+    "domain_cloud",
+    "domain_uiux",
+    "domain_business_analytics",
+    "skill_python",
+    "skill_web",
+    "skill_data_science",
+    "skill_ai_ml",
+    "skill_sql_db",
+    "skill_cloud_devops",
+    "skill_security",
+    "skill_uiux",
+    "skill_testing",
+    "skill_business_bi",
+    "skill_backend",
+    "skill_frontend",
+    "skill_dsa",
+    "work_pref_coding",
+    "work_pref_analytical",
+    "work_pref_creative",
+    "work_pref_security",
+    "work_pref_management"
+  ],
+  "train_size": 1400,
+  "test_size": 350,
+  "random_forest": {
+    "accuracy": 94.0,
+    "f1_score": 93.97,
+    "top3_accuracy": 100.0,
+    "top5_accuracy": 100.0,
+    "cv_mean_accuracy": 93.89,
+    "cv_std": 1.06,
+    "n_estimators": 220
+  },
+  "decision_tree": {
+    "accuracy": 81.14,
+    "f1_score": 80.75,
+    "max_depth": 14
+  },
+  "top_features": [
+    {
+      "feature": "skill_ai_ml",
+      "importance": 0.0683
+    },
+    {
+      "feature": "skill_cloud_devops",
+      "importance": 0.0661
+    },
+    {
+      "feature": "skill_backend",
+      "importance": 0.0613
+    },
+    {
+      "feature": "skill_data_science",
+      "importance": 0.0589
+    },
+    {
+      "feature": "skill_business_bi",
+      "importance": 0.0587
+    },
+    {
+      "feature": "skill_security",
+      "importance": 0.0586
+    },
+    {
+      "feature": "skill_testing",
+      "importance": 0.054
+    },
+    {
+      "feature": "skill_frontend",
+      "importance": 0.0529
+    },
+    {
+      "feature": "skill_sql_db",
+      "importance": 0.0505
+    },
+    {
+      "feature": "skill_python",
+      "importance": 0.0457
+    },
+    {
+      "feature": "skill_uiux",
+      "importance": 0.0438
+    },
+    {
+      "feature": "work_pref_analytical",
+      "importance": 0.0429
+    }
+  ],
+  "career_counts": {
+    "AI Engineer": 125,
+    "Backend Developer": 125,
+    "Business Analyst": 125,
+    "Cloud Engineer": 125,
+    "Cybersecurity Analyst": 125,
+    "Data Analyst": 125,
+    "Data Scientist": 125,
+    "DevOps Engineer": 125,
+    "Full Stack Developer": 125,
+    "Machine Learning Engineer": 125,
+    "Python Developer": 125,
+    "Software Tester": 125,
+    "UI/UX Designer": 125,
+    "Web Developer": 125
+  }
+}
