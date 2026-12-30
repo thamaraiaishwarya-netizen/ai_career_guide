@@ -1,2 +1,27 @@
-# Created by venv; see https://docs.python.org/3/library/venv.html
-*
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment secrets & local databases
+.env
+.env.local
+.env.*.local
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Vite
+node_modules/
+dist/
+npm-debug.log*
+
+# Vercel / OS / IDE
+.vercel/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
